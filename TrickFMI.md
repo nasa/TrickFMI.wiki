@@ -1,6 +1,6 @@
-Welcome to the TrickFMI wiki!
+#Welcome to the TrickFMI wiki!
 
-TrickFMI: A Functional Mockup Interface (FMI) Standard Implementation for Trick Base Models and Simulations
+#TrickFMI: A Functional Mockup Interface (FMI) Standard Implementation for Trick Base Models and Simulations
 
 This software supports FMI based model exchange with Trick based simulations.
 

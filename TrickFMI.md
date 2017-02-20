@@ -10,8 +10,8 @@ The Functional Mockup Interface (FMI) standard was developed in partnership with
 
 There are two principal components to the software:
 
-A C based software implementation for wrapping Trick based C models that provide an FMI compliant interface;
-A collection of C++ classes that can be used in a Trick based simulation to use an FMI compliant model (FMU).
+* A C based software implementation for wrapping Trick based C models that provide an FMI compliant interface;
+* A collection of C++ classes that can be used in a Trick based simulation to use an FMI compliant model (FMU).
 Copyright:
 
 Copyright 2017 United States Government as represented by the Administrator of the National Aeronautics and Space Administration. No copyright is claimed in the United States under Title 17, U.S. Code. All Other Rights Reserved.
